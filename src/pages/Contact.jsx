@@ -29,7 +29,7 @@ export default function Contact() {
     }
 
     try {
-      await axios.post("http://localhost:5000/api/contact", form);
+      await axios.post(`${import.meta.env.VITE_API_URL}/api/contact`, form);
       alert("Message sent successfully ✅");
 
       setForm({
