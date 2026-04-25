@@ -1,0 +1,344 @@
+/* GLOBAL */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  height: 600px;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 600px;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+/* OVERLAY */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  color: white;
+}
+
+/* TEXT */
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* BOOKING BOX */
+.booking-box {
+  background: white;
+  color: black;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.booking-box h5 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.booking-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.booking-box button {
+  width: 100%;
+  padding: 12px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.booking-box button:hover {
+  background: #0b5ed7;
+  transform: scale(1.05);
+}
+
+/* ================= SERVICES ================= */
+.services h2 {
+  color: #003366;
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background: #f0f7ff;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(13,110,253,0.2);
+}
+
+/* ================= STATS ================= */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px;
+  background: #f5f9ff;
+  text-align: center;
+}
+
+.stats div {
+  transition: 0.3s;
+}
+
+.stats div:hover {
+  transform: scale(1.1);
+}
+
+.stats h2 {
+  color: #0d6efd;
+}
+
+/* ================= WHY ================= */
+.why {
+  text-align: center;
+  padding: 60px;
+}
+
+.why h2 {
+  color: #003366;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.why-grid div {
+  background: #f0f7ff;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.why-grid div:hover {
+  background: #0d6efd;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ================= CTA ================= */
+.cta {
+  background: linear-gradient(135deg, #0d6efd, #003366);
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+.cta button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: white;
+  color: #0d6efd;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cta button:hover {
+  transform: scale(1.05);
+}
+
+/* ================= TIPS ================= */
+.tips {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  background: #f8fbff;
+}
+
+.tips-text {
+  width: 50%;
+}
+
+.tips-text h2 {
+  color: #003366;
+}
+
+.tips-text p {
+  margin-top: 15px;
+  color: #555;
+}
+
+.tips-text button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.tips-text button:hover {
+  transform: scale(1.05);
+}
+
+.tips-image img {
+  width: 350px;
+  transition: 0.4s;
+}
+
+.tips-image img:hover {
+  transform: scale(1.1) rotate(-2deg);
+}
+
+/* ================= ANIMATIONS ================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= WHATSAPP ================= */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .hero-overlay {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .booking-box {
+    margin-top: 20px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tips {
+    flex-direction: column;
+  }
+
+  .tips-text {
+    width: 100%;
+  }
+
+  .tips-image img {
+    margin-top: 20px;
+    width: 250px;
+  }
+}
+
+/* WHATSAPP BUTTON FIX */
+/* ================= WHATSAPP BUTTON ================= */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  width: 60px;
+  height: 60px;
+
+  background: #25d366;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  font-size: 28px;
+
+  cursor: pointer;
+  z-index: 9999;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+  animation: pulse 1.5s infinite;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.whatsapp:hover {
+  transform: scale(1.15);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+/* Animation */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}

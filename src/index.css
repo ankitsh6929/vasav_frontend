@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.hero {
+  height: 500px;
+  background: linear-gradient(to right, #cce7ff, #ffffff);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+}
+
+.booking-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: green;
+  padding: 15px;
+  border-radius: 50%;
+  color: white;
+}
