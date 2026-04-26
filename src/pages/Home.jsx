@@ -185,7 +185,7 @@ export default function Home() {
       </section>
 
       <a
-  href="https://wa.me/917202045678"
+  href="https://wa.me/917002397123"
   target="_blank"
   rel="noopener noreferrer"
   className="whatsapp"
