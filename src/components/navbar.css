@@ -1,119 +1,233 @@
-/* ================= NAVBAR ================= */
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 9999; /* always on top */
-  background: white;
-}
-
 .nav-main {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 15px 50px;
-  background: white;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  justify-content: space-between;
+  background: #082b4d;
+  padding: 18px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
 }
 
 /* LOGO */
+/* LOGO */
+
 .logo {
-  font-size: 20px;
-  font-weight: bold;
-  color: #003366;
-}
-
-/* MENU */
-.menu {
   display: flex;
-  gap: 30px;
-  list-style: none;
-  font-weight: 600;
-}
-
-.menu li {
-  position: relative;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
   cursor: pointer;
-  padding: 5px 0;
-}
-
-/* HOVER EFFECT */
-.menu li:hover {
-  color: #0d6efd;
-}
-
-/* ================= MEGA MENU ================= */
-.mega {
-  position: absolute;
-  top: 45px;
-  left: 0;
-
-  width: 230px;
-  max-height: 300px;
-  overflow-y: auto;
-
-  background: white;
-  border-radius: 10px;
-  padding: 10px 0;
-
-  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-
-  z-index: 9999;
-
-  /* animation hidden state */
-  opacity: 0;
-  transform: translateY(10px);
-  visibility: hidden;
-  transition: all 0.3s ease;
-}
-
-/* SHOW ON HOVER */
-.menu li:hover .mega {
-  opacity: 1;
-  transform: translateY(0);
-  visibility: visible;
-}
-
-/* ITEMS */
-.mega div {
-  padding: 10px 20px;
+  flex: 1;
   transition: 0.3s;
 }
 
-.mega div:hover {
-  background: #f0f7ff;
+.logo:hover {
+  transform: scale(1.02);
+}
+
+.logo-img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: white;
+  padding: 4px;
+}
+
+.logo-text {
+  font-size: 36px;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* MENUS */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+}
+
+.left-menu {
+  justify-content: flex-start;
+}
+
+.right-menu {
+  justify-content: flex-end;
+}
+
+/* MENU ITEMS */
+.menu li {
+  position: relative;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  white-space: nowrap;
+}
+
+.menu li:hover {
+  color: #3ea6ff;
+}
+
+/* DROPDOWN FIX */
+.dropdown {
+  position: relative;
+}
+
+/* DROPDOWN */
+.mega {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  color: black;
+  min-width: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+/* DROPDOWN ITEMS */
+.mega-item {
+  padding: 14px 18px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.mega-item:hover {
+  background: #f3f7ff;
   color: #0d6efd;
 }
 
-/* SCROLLBAR */
-.mega::-webkit-scrollbar {
-  width: 6px;
-}
-.mega::-webkit-scrollbar-thumb {
-  background: #ccc;
-  border-radius: 10px;
-}
-
-/* ================= HERO FIX ================= */
-/* VERY IMPORTANT */
-.hero,
-.carousel,
-.carousel-inner,
-.carousel-item {
-  position: relative;
-  z-index: 1;
+/* PHONE */
+.phone {
+  font-size: 15px;
+  font-weight: bold;
+  white-space: nowrap;
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+  height: 40px;
 }
 
-/* ================= RESPONSIVE ================= */
-@media (max-width: 768px) {
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .nav-main {
+    padding: 15px 20px;
+  }
+
   .menu {
+    gap: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav-main {
     flex-direction: column;
     gap: 15px;
   }
 
-  .mega {
-    position: static;
-    width: 100%;
-    max-height: none;
-    box-shadow: none;
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .left-menu,
+  .right-menu {
+    justify-content: center;
+  }
+
+  .phone {
+    margin-left: 0;
+  }
+}
+
+
+
+/* existing navbar.css code above */
+
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .nav-main {
+    padding: 15px 20px;
+  }
+
+  .menu {
+    gap: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav-main {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .left-menu,
+  .right-menu {
+    justify-content: center;
+  }
+
+  .phone {
+    margin-left: 0;
+  }
+}
+
+
+/* 🔥 ADD STEP 4 BELOW THIS */
+
+@media (max-width: 1200px) {
+
+  .logo-text {
+    font-size: 28px;
+  }
+
+  .logo-img {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .logo {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .logo-text {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .logo-img {
+    width: 42px;
+    height: 42px;
   }
 }

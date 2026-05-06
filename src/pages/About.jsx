@@ -18,7 +18,7 @@ export default function About() {
           <h2>WHAT WE OFFER</h2>
 
           <p className="about-subtext">
-            Looking for a trustworthy and specialized transport company? 
+            Looking for a trustworthy and specialized transport company?
             <span> Get in touch</span> with us today!
           </p>
         </div>
@@ -51,6 +51,93 @@ export default function About() {
               Deliver fast, safe, and affordable logistics solutions with complete
               customer satisfaction and transparency.
             </p>
+          </div>
+
+        </div>
+
+        {/* COMPANY OVERVIEW */}
+        <div className="company-profile">
+
+          <div className="profile-box">
+            <h3>COMPANY OVERVIEW</h3>
+
+            <p>
+              Vasav Cargo Movers is a professionally managed transport and logistics
+              company based in Guwahati, Assam. We are committed to delivering safe,
+              reliable, and cost-effective transportation solutions across India.
+            </p>
+
+            <p>
+              With operational expertise and a strong service network, we ensure
+              smooth and timely movement of goods for our valued clients.
+            </p>
+          </div>
+
+          {/* SERVICES */}
+          <div className="profile-services">
+
+            <div className="service-card">
+              <h4>OUR SERVICES</h4>
+
+              <ul>
+                <li>✔ Full Truck Load (FTL) Services</li>
+                <li>✔ Part Load & Consolidated Cargo</li>
+                <li>✔ Door-to-Door Transportation</li>
+                <li>✔ Industrial & Commercial Goods Movement</li>
+                <li>✔ Warehouse & Temporary Storage Support</li>
+                <li>✔ All India Transport Services</li>
+              </ul>
+            </div>
+
+            <div className="service-card">
+              <h4>WHY CHOOSE US</h4>
+
+              <ul>
+                <li>➤ On-Time Delivery Commitment</li>
+                <li>➤ Safe & Secure Handling</li>
+                <li>➤ Competitive Freight Rates</li>
+                <li>➤ Experienced Drivers & Staff</li>
+                <li>➤ Fast Response & Customer Support</li>
+              </ul>
+            </div>
+
+          </div>
+
+          {/* CLIENTS */}
+          <div className="clients-section">
+
+            <h3>OUR VALUED CLIENTS</h3>
+
+            <div className="clients-grid">
+              <div>CG Foods</div>
+              <div>Agrovise Impex</div>
+              <div>Tripoot India Pvt Ltd</div>
+              <div>Fena Private Limited</div>
+              <div>Indian Oil Corporation Ltd</div>
+              <div>National Seeds Corporation</div>
+              <div>Eastman Auto & Power Ltd</div>
+              <div>Rajshree Energy</div>
+            </div>
+
+          </div>
+
+          {/* CONTACT */}
+          <div className="about-contact">
+
+            <h3>CONTACT DETAILS</h3>
+
+            <p>
+              📍 N.H.-37, Lalmati, Beltola, Guwahati, Assam – 781029
+            </p>
+
+            <p>
+              📞 +91-7002397123 / 9468449623
+            </p>
+
+            <p>
+              ✉ vasavcargomovers@gmail.com
+            </p>
+
           </div>
 
         </div>

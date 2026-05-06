@@ -1,115 +1,174 @@
-/* GLOBAL */
+/* ================= GLOBAL ================= */
+
 body {
   font-family: 'Poppins', sans-serif;
   scroll-behavior: smooth;
+  background: #f8fbff;
 }
 
 /* ================= HERO ================= */
+
 .hero {
   position: relative;
-  height: 600px;
+  height: 650px;
   overflow: hidden;
 }
 
 .hero-img {
-  height: 600px;
+  height: 650px;
   object-fit: cover;
-  filter: brightness(60%);
+  filter: brightness(55%);
 }
 
-/* OVERLAY */
 .hero-overlay {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
+
   padding: 60px;
   color: white;
 }
 
-/* TEXT */
 .hero-text h1 {
-  font-size: 48px;
-  font-weight: 700;
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.2;
 }
 
 .hero-text p {
-  font-size: 20px;
-  margin-top: 10px;
+  font-size: 22px;
+  margin-top: 15px;
 }
 
-/* BOOKING BOX */
+/* ================= BOOKING BOX ================= */
+
 .booking-box {
   background: white;
   color: black;
-  padding: 25px;
-  border-radius: 15px;
-  width: 320px;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  padding: 30px;
+  border-radius: 20px;
+  width: 340px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
 }
 
 .booking-box h5 {
   text-align: center;
-  margin-bottom: 15px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #003366;
 }
 
 .booking-box input {
   width: 100%;
-  padding: 12px;
-  margin-bottom: 12px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.booking-box input:focus {
+  border-color: #0d6efd;
 }
 
 .booking-box button {
   width: 100%;
-  padding: 12px;
-  background: #0d6efd;
+  padding: 14px;
+  background: linear-gradient(135deg, #0d6efd, #003366);
   color: white;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   font-weight: bold;
   transition: 0.3s;
 }
 
 .booking-box button:hover {
-  background: #0b5ed7;
-  transform: scale(1.05);
+  transform: scale(1.04);
 }
 
 /* ================= SERVICES ================= */
+
 .services h2 {
+  color: #003366;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.card {
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  background: white;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(13,110,253,0.2);
+}
+
+.card h5 {
   color: #003366;
   font-weight: bold;
 }
 
-.card {
-  border-radius: 15px;
-  transition: all 0.3s ease;
-  background: #f0f7ff;
-  border: none;
+/* ================= COMPANY DETAILS ================= */
+
+.company-details {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 70px 40px;
+  flex-wrap: wrap;
+  background: white;
 }
 
-.card:hover {
-  transform: translateY(-10px) scale(1.03);
-  box-shadow: 0 20px 40px rgba(13,110,253,0.2);
+.detail-card {
+  background: linear-gradient(135deg, #0d6efd, #003366);
+  color: white;
+  padding: 35px;
+  width: 320px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.detail-card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.detail-card h4 {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.detail-card p {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
 }
 
 /* ================= STATS ================= */
+
 .stats {
   display: flex;
   justify-content: space-around;
-  padding: 60px;
-  background: #f5f9ff;
+  padding: 70px 40px;
+  background: #f0f7ff;
   text-align: center;
+  flex-wrap: wrap;
 }
 
 .stats div {
   transition: 0.3s;
+  margin: 20px;
 }
 
 .stats div:hover {
@@ -118,30 +177,41 @@ body {
 
 .stats h2 {
   color: #0d6efd;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.stats p {
+  font-weight: 600;
+  color: #444;
 }
 
 /* ================= WHY ================= */
+
 .why {
   text-align: center;
-  padding: 60px;
+  padding: 80px 40px;
+  background: white;
 }
 
 .why h2 {
   color: #003366;
+  font-weight: 800;
 }
 
 .why-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  margin-top: 30px;
-  gap: 20px;
+  margin-top: 40px;
+  gap: 25px;
 }
 
 .why-grid div {
-  background: #f0f7ff;
-  padding: 20px;
-  border-radius: 10px;
+  background: #f5f9ff;
+  padding: 25px;
+  border-radius: 15px;
   transition: 0.3s;
+  font-weight: 600;
 }
 
 .why-grid div:hover {
@@ -151,20 +221,25 @@ body {
 }
 
 /* ================= CTA ================= */
+
 .cta {
   background: linear-gradient(135deg, #0d6efd, #003366);
   color: white;
   text-align: center;
-  padding: 50px;
+  padding: 70px 20px;
+}
+
+.cta h2 {
+  font-weight: 800;
 }
 
 .cta button {
-  margin-top: 15px;
-  padding: 10px 25px;
+  margin-top: 20px;
+  padding: 14px 30px;
   background: white;
   color: #0d6efd;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   font-weight: bold;
   transition: 0.3s;
 }
@@ -174,12 +249,14 @@ body {
 }
 
 /* ================= TIPS ================= */
+
 .tips {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 80px;
+  padding: 90px 60px;
   background: #f8fbff;
+  gap: 50px;
 }
 
 .tips-text {
@@ -188,20 +265,22 @@ body {
 
 .tips-text h2 {
   color: #003366;
+  font-weight: 800;
 }
 
 .tips-text p {
-  margin-top: 15px;
+  margin-top: 18px;
   color: #555;
+  line-height: 1.8;
 }
 
 .tips-text button {
-  margin-top: 20px;
-  padding: 10px 20px;
+  margin-top: 25px;
+  padding: 12px 25px;
   background: #0d6efd;
   color: white;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   transition: 0.3s;
 }
 
@@ -210,15 +289,37 @@ body {
 }
 
 .tips-image img {
-  width: 350px;
+  width: 380px;
   transition: 0.4s;
 }
 
 .tips-image img:hover {
-  transform: scale(1.1) rotate(-2deg);
+  transform: scale(1.08);
 }
 
-/* ================= ANIMATIONS ================= */
+/* ================= FOOTER CONTACT ================= */
+
+.footer-contact {
+  background: #082b4d;
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.footer-contact h2 {
+  font-size: 38px;
+  margin-bottom: 25px;
+  font-weight: 800;
+}
+
+.footer-contact p {
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ================= ANIMATION ================= */
+
 .fade-in {
   opacity: 0;
   transform: translateY(30px);
@@ -231,70 +332,14 @@ body {
 }
 
 /* ================= WHATSAPP ================= */
-.whatsapp {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background: #25d366;
-  color: white;
-  padding: 15px;
-  border-radius: 50%;
-  font-size: 20px;
-  cursor: pointer;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-  animation: pulse 1.5s infinite;
-}
 
-@keyframes pulse {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.1); }
-  100% { transform: scale(1); }
-}
-
-/* ================= RESPONSIVE ================= */
-@media (max-width: 768px) {
-
-  .hero-overlay {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .booking-box {
-    margin-top: 20px;
-  }
-
-  .stats {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .why-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .tips {
-    flex-direction: column;
-  }
-
-  .tips-text {
-    width: 100%;
-  }
-
-  .tips-image img {
-    margin-top: 20px;
-    width: 250px;
-  }
-}
-
-/* WHATSAPP BUTTON FIX */
-/* ================= WHATSAPP BUTTON ================= */
 .whatsapp {
   position: fixed;
   bottom: 20px;
   right: 20px;
 
-  width: 60px;
-  height: 60px;
+  width: 65px;
+  height: 65px;
 
   background: #25d366;
   color: white;
@@ -304,41 +349,107 @@ body {
   justify-content: center;
 
   border-radius: 50%;
-  font-size: 28px;
+  font-size: 30px;
 
   cursor: pointer;
   z-index: 9999;
 
-  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 
   animation: pulse 1.5s infinite;
 
   transition: all 0.3s ease;
 }
 
-/* Hover Effect */
 .whatsapp:hover {
   transform: scale(1.15);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
 }
 
-/* Pulse Animation */
+/* ================= ANIMATION ================= */
+
 @keyframes pulse {
   0% {
     transform: scale(1);
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
   }
-  70% {
+
+  50% {
     transform: scale(1.1);
-    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
   }
+
   100% {
     transform: scale(1);
   }
 }
-/* Animation */
-@keyframes pulse {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.1); }
-  100% { transform: scale(1); }
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+  .hero-overlay {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tips {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tips-text {
+    width: 100%;
+  }
+
+  .tips-image img {
+    width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero {
+    height: auto;
+  }
+
+  .hero-img {
+    height: 600px;
+  }
+
+  .hero-overlay {
+    padding: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .booking-box {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-details {
+    padding: 50px 20px;
+  }
+
+  .detail-card {
+    width: 100%;
+  }
 }
